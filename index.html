@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Tiếng Anh kế toán thuế</title>
+<meta name="claude:search" content="An English listening and speaking app for accountants and tax staff working in Vietnam, with Vietnamese guidance, starting at CEFR A2 and moving to B1. It has 80 short work dialogues in three courses: accounting, Vietnamese tax, and foreign-invested companies. The learner plays audio lessons that advance by themselves, repeats sentences, role-plays a conversation, translates aloud and searches a glossary of accounting terms, collecting a red PAID stamp per lesson on a ledger-green card.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1f19);--ink:light-dark(#14241e,#e9f3ee);--soft:light-dark(#4b6259,#a9c2b7);--field:light-dark(#0f5a43,#0c4433);--on:#fff;--onsoft:#cfe6db;--line:light-dark(#cfdfd7,#294539);--tint:light-dark(#e9f4ee,#17352a);--seal:light-dark(#c92a1b,#ff7563);--act:light-dark(#0f5a43,#86d3b4);--onact:light-dark(#fff,#07251b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.band{padding:28px max(5vw,16px)}.band>*{max-width:760px;margin-inline:auto}.field{background:var(--field);color:var(--on)}.field .soft{color:var(--onsoft)}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.08;margin:0;font-weight:700;text-wrap:balance}h2{font-size:21px;line-height:1.25;margin:0}p{margin:0}.soft{color:var(--soft)}.small{font-size:14px}
+.st{display:grid;gap:16px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.bt{justify-content:space-between}
+button,a.b{font-family:inherit;font-weight:600;font-size:16px;line-height:1.2;min-height:46px;padding:10px 18px;border-radius:10px;border:0;background:var(--act);color:var(--onact);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button.alt{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.field button:not(.alt){background:#fff;color:#0c4a37}
+button[aria-pressed=true],nav [aria-current]{background:var(--act);color:var(--onact);box-shadow:none}.field button[aria-pressed=true]{background:#fff;color:#0c4a37}
+:focus-visible{outline:3px solid var(--seal);outline-offset:2px}a{color:inherit}
+svg{width:22px;height:22px;fill:currentColor;flex:none}
+/* thẻ đóng dấu */
+.card{display:grid;gap:12px;background:#fff;color:#14241e;border-radius:6px;padding:16px;box-shadow:0 10px 0 -4px #083828}
+.wk{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;border-top:1px solid #cfdfd7;padding-top:10px}.wk:first-child{border:0;padding:0}.wk p{font-size:14px;color:#4b6259}.wk b{color:#14241e}
+.sl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.sl a{aspect-ratio:1;max-height:76px;width:100%;border:1.5px dashed #9bb8aa;border-radius:8px;display:grid;place-items:center;text-decoration:none;color:#355247;font-weight:600;font-size:18px;position:relative}
+.sl a.now{border:2.5px solid #0f5a43;color:#0f5a43}.sl a.part::after{content:"";position:absolute;bottom:7px;width:18px;height:4px;border-radius:2px;background:#cf2f1d}
+.sl a.done{border-style:solid;border-color:#cfdfd7}.seal{border:2.5px solid #c92a1b;color:#c92a1b;border-radius:5px;padding:4px 5px;font-weight:800;font-size:clamp(11px,3.3vw,15px);line-height:1;letter-spacing:.03em;transform:rotate(-11deg)}
+nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}nav button{padding:8px 4px;font-size:15px;background:var(--tint);color:var(--ink)}
+input[type=range]{width:100%;height:32px;accent-color:#fff;margin:0}.time{display:flex;justify-content:space-between;font-size:14px;font-variant-numeric:tabular-nums}
+.keys{display:flex;justify-content:center;gap:10px;align-items:center}.keys button{padding:10px 12px;min-width:50px}.keys .big{width:72px;height:72px;border-radius:50%;padding:0}.big svg{width:34px;height:34px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{padding:8px 12px;font-size:14px;min-height:44px}
+ol{list-style:none;margin:0;padding:0}.lines li{border-top:1px solid var(--line)}.lines button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:4px;width:100%;padding:12px 10px}.lines button:focus-visible{outline:3px solid var(--seal)}
+.lines .me{background:var(--tint)}.lines .cur{box-shadow:inset 0 0 0 2px var(--seal);border-radius:8px}.ja{font-size:19px;line-height:1.45;font-weight:500;overflow-wrap:anywhere}.tv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2px 20px}.tv p{padding:7px 0;border-top:1px solid var(--line)}.sai{color:var(--seal);text-decoration:underline;text-underline-offset:4px}input[type=search]{font-family:inherit;font-size:16px;width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink)}
+.big1{font-size:clamp(23px,5.6vw,30px)}.ex{background:var(--tint);border-radius:12px;padding:22px 18px;display:grid;gap:14px;min-height:210px;align-content:center}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--seal);width:0}
+textarea{font-family:inherit;font-size:17px;line-height:1.5;width:100%;min-height:84px;padding:12px;border:1.5px solid var(--soft);border-radius:10px;background:var(--bg);color:var(--ink)}
+details{border-top:1px solid var(--line);padding-block:10px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}details>div{display:grid;gap:12px;padding-bottom:8px}
+label.ck{display:inline-flex;gap:8px;align-items:center;min-height:44px}label.ck input{width:20px;height:20px;accent-color:var(--field)}.gr{border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:4px}
+</style></head><body><main id="app"></main><audio id="au" preload="auto"></audio><audio id="cl" preload="auto"></audio>
+<script src="bai.js?v=1"></script>
+<script>
+// Trình duyệt giữ bản cũ tới 10 phút: hỏi thẳng máy chủ, có bản mới thì tải lại (chỉ khi đang ở trang danh sách).
+(()=>{
+  if(!location.hostname.endsWith('github.io')&&!window.THU_BAN_MOI)return;
+  const so=t=>(t.match(/bai\.js\?v=(\d+)/)||[])[1],nay=so(document.querySelector('script[src^="bai.js"]').src);
+  const xem=async()=>{
+    if(location.hash)return;
+    try{
+      const moi=so(await(await fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'})).text());
+      if(!moi||+moi<=+nay||sessionStorage.getItem('ban-moi')===moi||location.hash)return;
+      sessionStorage.setItem('ban-moi',moi);
+      await fetch(location.href,{cache:'reload'});
+      location.reload();
+    }catch(e){}
+  };
+  xem();document.addEventListener('visibilitychange',()=>{if(!document.hidden)xem()});
+})();
+</script>
+<script>{
+const $=q=>document.querySelector(q),app=$('#app'),au=$('#au'),cl=$('#cl'),N=BAI.length;
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}};
+const TUAN=[['Ở văn phòng', 'A2'],['Chứng từ và thanh toán', 'A2'],['Con số và công nợ', 'A2'],['Khép sổ và tài sản', 'A2'],['Điện thoại, email, họp', 'A2 lên B1'],['Báo cáo và kiểm toán', 'A2 lên B1'],['Thuế giá trị gia tăng và hóa đơn', 'A2'],['Kê khai và nộp thuế', 'A2'],['Lương, bảo hiểm, thuế cá nhân', 'A2 lên B1'],['Thuế thu nhập doanh nghiệp', 'A2 lên B1'],['Nhà thầu, hoàn thuế, ưu đãi', 'B1'],['Kiểm tra thuế và luật mới', 'B1'],['Làm việc với công ty mẹ', 'A2 lên B1'],['Xuất nhập khẩu', 'A2 lên B1'],['Chuẩn mực, ngân sách, kiểm toán', 'B1'],['Nghề nghiệp và giao tiếp', 'A2 lên B1']];
+const KHOA=[{t:'Kế toán',m:'30 hội thoại ở văn phòng, bắt đầu từ A2 với câu ngắn.'},{t:'Thuế Việt Nam',m:'30 hội thoại về hóa đơn, kê khai, lương, thuế doanh nghiệp và kiểm tra thuế.'},{t:'Công ty nước ngoài',m:'20 hội thoại về công ty mẹ, xuất nhập khẩu, chuẩn mực quốc tế, họp và phỏng vấn.'}],MOC=[0,30,60,80],khoaCua=n=>n>60?2:n>30?1:0;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ic={mic:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 0 0-7 0v6A3.5 3.5 0 0 0 12 15zM18 11.5a6 6 0 0 1-12 0H4a8 8 0 0 0 7 7.9V22h2v-2.6a8 8 0 0 0 7-7.9z"/></svg>',play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>',pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',next:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l10 7-10 7zM16 5h3v14h-3z"/></svg>',prev:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5L9 12l10 7zM5 5h3v14H5z"/></svg>'};
+/* tiến độ: chỉ nằm trong trình duyệt này */
+let P=Object.assign({nghe:[],vai:[],noi:[],dich:[],kho:[],cur:1},LS.get('anh-ke-toan',{})),opt=Object.assign({mode:'next',rate:1,vi:true},LS.get('anh-tuy-chon',{}));
+P.last=[0,1,2].map(i=>P.last?.[i]||MOC[i]+1);
+const save=()=>{P.last[khoaCua(P.cur)]=P.cur;return LS.set('anh-ke-toan',P)},saveO=()=>LS.set('anh-tuy-chon',opt),mark=(k,n)=>{if(!P[k].includes(n))P[k].push(n);save()};
+const xong=n=>P.nghe.includes(n)&&P.vai.includes(n),part=n=>['nghe','vai','noi','dich'].some(k=>P[k].includes(n));
+let cur=Math.min(N,Math.max(1,P.cur|0)),view='home',tab='nghe',khoa=khoaCua(cur),loaded=0,ahead={n:0,url:''},urlNow='',err='',lineNow=-2;
+const file=n=>'am/'+String(n).padStart(2,'0')+'.mp3',after=n=>n>=N?1:n+1,mm=x=>Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0');
+/* phát cả bài: file âm thanh thật, để máy phát tiếp khi tắt màn hình */
+async function prefetch(n){if(ahead.n===n)return;if(ahead.url)URL.revokeObjectURL(ahead.url);ahead={n,url:''};try{const r=await fetch(file(n)),b=await r.blob();if(r.ok&&ahead.n===n&&b.size>1e4)ahead.url=URL.createObjectURL(b)}catch{}}
+function load(n,play){const old=urlNow;cur=loaded=n;P.cur=n;save();lineNow=-2;err='';if(ahead.n===n&&ahead.url){au.src=urlNow=ahead.url;ahead={n:0,url:''}}else{au.src=file(n);urlNow=''}if(old)URL.revokeObjectURL(old);au.defaultPlaybackRate=au.playbackRate=opt.rate;if(play)playNow();media();if(view==='bai'&&tab==='nghe'){if(location.hash!=='#bai-'+n){history.replaceState(null,'','#bai-'+n)}render()}}
+function playNow(){stopClip();if(loaded!==cur)return load(cur,true);err='';au.play().catch(e=>{if(e.name!=='AbortError'){err='Chưa phát được. Bạn bấm nút phát lần nữa.';paint()}})}
+function media(){const m=navigator.mediaSession;if(!m)return;try{m.metadata=new MediaMetadata({title:`Bài ${cur}. ${BAI[cur-1].vi}`,artist:'Tiếng Anh kế toán thuế'});const h={play:playNow,pause:()=>au.pause(),nexttrack:()=>load(after(cur),true),previoustrack:()=>load(cur>1?cur-1:N,true),seekbackward:()=>{au.currentTime-=10},seekforward:()=>{au.currentTime+=10}};for(const k in h)try{m.setActionHandler(k,h[k])}catch{}}catch{}}
+au.onended=()=>{mark('nghe',cur);if(opt.mode==='one'){au.currentTime=0;playNow()}else if(opt.mode==='next')load(after(cur),true);else render()};
+au.onplaying=()=>{paint();prefetch(after(cur))};au.onplay=au.onpause=au.ontimeupdate=()=>paint();au.onerror=()=>{if(!loaded)return;loaded=0;err='Không tải được bài này. Kiểm tra mạng rồi bấm phát lại.';paint()};
+function paint(){const b=$('#pp');if(!b)return;const on=loaded===cur&&!au.paused,t=loaded===cur?au.currentTime:0;if(b.dataset.s!==String(on)){b.dataset.s=on;b.innerHTML=on?ic.pause:ic.play;b.setAttribute('aria-label',on?'Tạm dừng':'Phát')}
+ const r=$('#seek');if(!r.matches(':active'))r.value=t;$('#t0').textContent=mm(t);$('#msg').textContent=err;let l=-1;if(loaded===cur)for(const[x,i]of BAI[cur-1].s)if(x<=t+.05)l=i;if(l!==lineNow){lineNow=l;document.querySelectorAll('.lines button').forEach((e,i)=>e.classList.toggle('cur',i===l&&loaded===cur))}}
+/* phát một câu */
+let tick=0,clipSrc='';
+function stopClip(){if(mic)tatMic();cancelAnimationFrame(tick);cl.pause()}
+function clip(n,i,cb){au.pause();stopClip();const[a,b]=BAI[n-1].c[i],f=file(n);const go=()=>{if(Math.abs(cl.currentTime-a)>.03)cl.currentTime=a;cl.playbackRate=opt.rate;cl.play().then(()=>{const w=()=>{if(cl.paused)return;if(cl.currentTime>=b){cl.pause();cb?.();return}tick=requestAnimationFrame(w)};w()}).catch(e=>{if(e.name!=='AbortError'){const m=$('#xm');if(m)m.textContent='Bấm "Nghe câu mẫu" để phát.'}})};
+ if(clipSrc!==f){clipSrc=f;cl.src=f}if(cl.readyState>=1)go();else{cl.onloadedmetadata=()=>{cl.onloadedmetadata=null;go()};cl.load()}cl.onerror=()=>{clipSrc='';const m=$('#xm');if(m)m.textContent='Không tải được âm thanh. Kiểm tra mạng rồi thử lại.'}}
+/* luyện nói: hàng đợi câu. X={k,n,q:[[bài,câu]],i,open} */
+let X=null;
+const sent=(n,i)=>i<8?BAI[n-1].l[i].slice(1):BAI[n-1].p[i-8];
+function start(k,n){const q=k==='kho'?P.kho.map(s=>s.split('-').map(Number)):k==='dich'?[8,9,10,11].map(i=>[n,i]):BAI[n-1].l.map((l,i)=>[n,i]);X={k,n,q,i:0,open:k==='noi',end:!q.length}}
+function enter(auto){if(!X||X.end)return;const[n,i]=X.q[X.i],you=X.k!=='vai'||BAI[n-1].l[i][0]==='B';X.open=X.k==='noi'||!you;X.txt='';X.kq='';render();if(auto){if(X.k==='noi'||!you)clip(n,i,()=>X?.k==='vai'?0:wait(n,i));else wait(n,i)}}
+let wt=0;function wait(n,i){clearInterval(wt);const[a,b]=BAI[n-1].c[i],ms=Math.max(2500,(b-a)*1600+1200),t0=Date.now(),m=$('#xm');if(m)m.textContent='Đến lượt bạn, nói to lên nhé.';wt=setInterval(()=>{const e=$('#gap');if(!e)return clearInterval(wt);const p=Math.min(1,(Date.now()-t0)/ms);e.style.width=p*100+'%';if(p>=1){clearInterval(wt);const m=$('#xm');if(m)m.textContent=X.open?'Nghe lại hoặc sang câu tiếp.':'Xong thì mở câu mẫu để so.'}},80)}
+function step(){clearInterval(wt);stopClip();if(++X.i>=X.q.length){X.end=true;if(X.k!=='kho')mark(X.k,X.n);render();scrollTo(0,0)}else enter(true)}
+/* so chữ máy nghe với câu mẫu: đổi số thành chữ, bung dạng rút gọn, rồi so từng từ */
+const DV='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '),CH='x x twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+const so=n=>{if(n<20)return DV[n];if(n<100)return CH[n/10|0]+(n%10?' '+DV[n%10]:'');if(n<1000)return DV[n/100|0]+' hundred'+(n%100?' '+so(n%100):'');for(const[v,t]of[[1e9,'billion'],[1e6,'million'],[1e3,'thousand']])if(n>=v)return so(Math.floor(n/v))+' '+t+(n%v?' '+so(n%v):'');return ''};
+const THU={first:1,second:2,third:3,fifth:5,eighth:8,ninth:9,twelfth:12};
+const GON=[[/\bwon't\b/g,'will not'],[/\bcan't\b|\bcannot\b/g,'can not'],[/\blet's\b/g,'let us'],[/n't\b/g,' not'],[/'re\b/g,' are'],[/'ve\b/g,' have'],[/'ll\b/g,' will'],[/'m\b/g,' am'],[/'d\b/g,' would'],[/\b(it|that|what|he|she|there|who|where|how|here)'s\b/g,'$1 is'],[/\bokay\b/g,'ok'],[/\bmister\b|\bmr\b/g,'mr'],[/\b(lynn|lin|lynne|ling|len)\b/g,'linh'],[/\b(e|a) ?mail/g,'email'],[/\be invoice/g,'einvoice'],[/\bpay slip/g,'payslip'],[/\bpay roll/g,'payroll'],[/\bspread sheet/g,'spreadsheet'],[/\bset up\b/g,'setup'],[/\bdongs?\b/g,'dong']];
+const tu=s=>{let t=s.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/(\d),(?=\d{3})/g,'$1').replace(/\$\s*([\d.]+)( (?:hundred|thousand|million|billion))?/g,'$1$2 dollars').replace(/%/g,' percent ').replace(/\b(\d{1,2}):00\b/g,"$1 o'clock").replace(/(\d+)\.(\d+)/g,(_,a,b)=>a+' point '+[...b].join(' ')).replace(/(\d+)(st|nd|rd|th)\b/g,'$1').replace(/\d+/g,d=>+d>2009&&+d<2100?' twenty '+so(d%100)+' ':+d<1e12?' '+so(+d)+' ':d).replace(/\ba ?\/ ?o\b/g,'co').replace(/\bc ?\/ ?o\b/g,'co').replace(/\be-invoice/g,'einvoice').replace(/o'clock/g,'oclock').replace(/-/g,' ');
+ for(const[a,b]of GON)t=t.replace(a,b);
+ t=t.replace(/\b([a-z])\.(?=[a-z]\b)/g,'$1').replace(/\b(v a t|v a s|c i f|c i t|p i t|f d i|i f r s|h s|p d f|f o b|c o|a b c)\b/g,m=>m.replace(/ /g,'')).replace(/[^a-z0-9 ]/g,'').replace(/\bone (hundred|thousand)\b/g,'a $1').replace(/\b(hundred|thousand) and\b/g,'$1');
+ return t.split(/\s+/).filter(Boolean).map(x=>THU[x]?so(THU[x]):x==='twentieth'?'twenty':x)};
+/* từ nào của câu mẫu đã nói đúng (dãy con chung dài nhất) */
+function khop(nghe,mau){if(/\bdong\b/i.test(mau))nghe=nghe.replace(/\b(dung|dang|dom|don|tongue)\b/gi,'dong');const a=tu(nghe),W=mau.split(/\s+/),b=[],o=[];W.forEach((w,i)=>tu(w).forEach(x=>{b.push(x);o.push(i)}));
+ /* câu mẫu có thể gộp số qua nhiều từ, nên chuẩn hóa cả câu khi số từ lệch */
+ const f=tu(mau);if(f.join(' ')!==b.join(' ')){const m=a.length,n=f.length,d=Array.from({length:m+1},()=>Array(n+1).fill(0));for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=a[i-1]===f[j-1]?d[i-1][j-1]+1:Math.max(d[i-1][j],d[i][j-1]);return{p:Math.round(d[m][n]/Math.max(m,n)*100),W,bad:null}}
+ const m=a.length,n=b.length,d=Array.from({length:m+1},()=>Array(n+1).fill(0));for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=a[i-1]===b[j-1]?d[i-1][j-1]+1:Math.max(d[i-1][j],d[i][j-1]);
+ const ok=new Set;let i=m,j=n;while(i&&j){if(a[i-1]===b[j-1]){ok.add(j-1);i--;j--}else if(d[i-1][j]>=d[i][j-1])i--;else j--}
+ const bad=new Set;b.forEach((_,k)=>{if(!ok.has(k))bad.add(o[k])});return{p:Math.round(d[m][n]/Math.max(m,n)*100),W,bad}}
+const cham=(nghe,mau)=>{const k=khop(nghe,mau);return loi(k.p)+(k.bad&&k.bad.size&&k.p>=30?`<br>Từ cần nói lại: <span lang="en">${k.W.map((w,i)=>k.bad.has(i)?`<b class="sai">${esc(w)}</b>`:esc(w)).join(' ')}</span>`:'')};
+const loi=p=>p>=90?`Khớp ${p}%. Rất tốt!`:p>=65?`Khớp ${p}%. Gần đúng rồi, nghe lại câu mẫu và nói lần nữa.`:`Khớp ${p}%. Nghe lại câu mẫu rồi nói chậm hơn. Nếu bạn nói cách khác mà đúng nghĩa thì không sao.`;
+/* nút micro: trình duyệt tự nhận giọng nói, chỉ chạy khi trang mở trực tiếp */
+let SR=self===top&&(self.SpeechRecognition||self.webkitSpeechRecognition),mic=null;
+/* trên claude.ai: dùng phần đọc chính tả của trang, bọc lại cho giống bộ nhận giọng nói của trình duyệt */
+const MA={not_granted:'not-allowed',unavailable:'service-not-allowed',upstream_error:'network',rate_limited:'network'};
+function boc(d){return function(){let f='',p='',off=[],xongRoi=false,hen=0;const me=this,
+ ra=()=>{clearTimeout(hen);hen=setTimeout(()=>d.stop().catch(()=>{}),1800);const t=(f+p).trim();if(t)me.onresult?.({results:[[{transcript:t}]]})},
+ ket=r=>{if(xongRoi)return;xongRoi=true;clearTimeout(hen);off.forEach(x=>typeof x==='function'&&x());if(MA[r])me.onerror?.({error:MA[r]});me.onend?.()};
+ me.start=()=>{off=[d.onPartial(e=>{p=e.text;ra()}),d.onFinal(e=>{f+=e.text;p='';ra()}),d.onState(e=>{if(e.state==='idle')ket(e.reason)})];d.start({language:'en'}).catch(e=>ket(e.code))};
+ me.stop=me.abort=()=>{d.stop().catch(()=>{})}}}
+if(self!==top)self.claude?.use?.('dictation').then(d=>{if(d){SR=boc(d);if(X&&!X.end)render()}}).catch(()=>{});
+const LOI={'not-allowed':'Trình duyệt chưa được dùng micro. Bấm biểu tượng bên trái địa chỉ trang, cho phép micro rồi thử lại.','service-not-allowed':'Trình duyệt này không nhận giọng nói. Bạn mở link bằng Chrome hoặc Safari nhé.','language-not-supported':'Trình duyệt này không nhận tiếng Anh. Bạn mở link bằng Chrome nhé.','audio-capture':'Không tìm thấy micro trên máy này.',network:'Cần có mạng để máy nghe. Kiểm tra mạng rồi thử lại.','no-speech':'Máy chưa nghe thấy gì. Bấm nút rồi nói to hơn nhé.'};
+function tatMic(){const m=mic;mic=null;if(m)try{m.abort()}catch{}nutMic()}
+function nutMic(){const b=$('#mic');if(b){b.setAttribute('aria-pressed',!!mic);b.innerHTML=ic.mic+(mic?'Đang nghe, bấm để dừng':'Bấm để nói')}}
+function ketQua(h){X.kq=h;const e=$('#mr');if(e)e.innerHTML=h}
+function noi(){if(mic){mic.stop();return}clearInterval(wt);stopClip();au.pause();const g=$('#gap');if(g)g.style.width=0;$('#xm').textContent='';
+ const m=new SR(),[n,i]=X.q[X.i],ja=sent(n,i)[0];let ds=[],bao='';mic=m;m.lang='en-US';m.interimResults=true;m.maxAlternatives=5;
+ m.onresult=e=>{if(mic!==m)return;const R=[...e.results];ds=R.length===1?[...R[0]].map(x=>x.transcript):[R.map(x=>x[0].transcript).join('')];ketQua(`<span lang="en">${esc(ds[0])}</span>`)};
+ m.onerror=e=>{bao=LOI[e.error]||'Máy chưa nghe được. Bạn bấm nút thử lại nhé.'};
+ m.onend=()=>{if(mic!==m)return;mic=null;nutMic();ds=ds.filter(x=>tu(x).length);if(!ds.length)return ketQua(esc(bao||LOI['no-speech']));let p=-1,t='';for(const d of ds){const q=khop(d,ja).p;if(q>p){p=q;t=d}}ketQua(`Máy nghe được: <b lang="en">${esc(t)}</b><br>${cham(t,ja)}`)};
+ ketQua('Mời bạn nói câu tiếng Anh.');try{m.start()}catch{mic=null;ketQua(LOI['service-not-allowed'])}nutMic()}
+const seg=(k,o)=>`<div class="seg" role="group">${o.map(([v,t])=>`<button class="alt" data-a="opt" data-k="${k}" data-v="${v}" aria-pressed="${String(opt[k])===String(v)}">${t}</button>`).join('')}</div>`;
+const ck=(k,t)=>`<label class="ck"><input type="checkbox" id="o-${k}" data-o="${k}" ${opt[k]?'checked':''}>${t}</label>`;
+/* sổ thuật ngữ gom từ mọi bài */
+const TN=[...new Map(BAI.flatMap((b,i)=>b.tv.map(([e,v])=>[e,{e,v,n:i+1}])).reverse()).values()].sort((a,b)=>a.e.toLowerCase().localeCompare(b.e.toLowerCase()));
+const bo=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+function thuatNgu(q){q=bo(q.trim());const o=TN.filter(t=>!q||bo(t.e+' '+t.v).includes(q));return o.length?o.map(t=>`<p><b lang="en">${esc(t.e)}</b><br>${esc(t.v)}, <a href="#bai-${t.n}">bài ${t.n}</a></p>`).join(''):'<p>Không có từ này. Bạn thử từ ngắn hơn nhé.</p>'}
+function home(){const k=KHOA[khoa],from=MOC[khoa],go=khoaCua(cur)===khoa?cur:P.last[khoa],d=BAI.filter((_,i)=>khoaCua(i+1)===khoa&&xong(i+1)).length;return `<section class="band field"><div class="st"><h1>Tiếng Anh kế toán thuế</h1><div class="seg" role="group" aria-label="Chọn khóa">${KHOA.map((x,i)=>`<button class="alt" style="font-size:16px;padding:10px 20px" data-a="khoa" data-v="${i}" aria-pressed="${i===khoa}">${x.t}</button>`).join('')}</div><p class="soft">${k.m} Nghe xong và đóng vai xong một bài thì được đóng dấu PAID.</p>
+<div class="row"><a class="b" style="background:#fff;color:#0c4a37" href="#bai-${go}">${ic.play}${part(go)?'Học tiếp':'Bắt đầu'} bài ${go}</a><span class="soft">${d} trên ${MOC[khoa+1]-from} dấu</span></div>
+<div class="card">${TUAN.slice(from/5,MOC[khoa+1]/5).map((t,i)=>{const w=from/5+i;return `<div class="wk"><p><b>Tuần ${i+1}. ${t[0]}</b>, ${t[1]}</p><div class="sl">${[1,2,3,4,5].map(x=>w*5+x).map(n=>`<a href="#bai-${n}" class="${xong(n)?'done':part(n)?'part':''} ${n===go?'now':''}" aria-label="Bài ${n}: ${esc(BAI[n-1].vi)}${xong(n)?', đã xong':part(n)?', đang học':''}">${xong(n)?'<span class="seal" lang="en">PAID</span>':n}</a>`).join('')}</div></div>`}).join('')}</div>${khoa?`<p class="soft small">Quy định thuế, kế toán, hải quan trong bài tính đến tháng 12/2026 và đã rút gọn để học tiếng. Khi làm hồ sơ thật, hãy xem văn bản hiện hành.</p>`:''}</div></section>
+<section class="band"><div class="st"><div class="row bt"><h2>Câu cần luyện thêm: ${P.kho.length}</h2>${P.kho.length?'<a class="b" href="#on-lai">Ôn lại</a>':''}</div>${P.kho.length?'':'<p class="soft">Khi luyện nói, bấm "Cần luyện thêm" ở câu khó. Câu đó sẽ nằm ở đây.</p>'}
+<h2 style="margin-top:12px">Mỗi ngày một bài, khoảng 20 phút</h2><p><b>Nghe:</b> phát bài lúc đi đường hay làm việc nhà, tắt màn hình vẫn nghe được và tự sang bài tiếp.</p><p><b>Nói theo:</b> nghe từng câu rồi nói lại ngay.</p><p><b>Đóng vai:</b> bạn là nhân viên kế toán, trả lời đồng nghiệp hoặc sếp.</p><p><b>Dịch nói:</b> nhìn câu tiếng Việt, nói bằng tiếng Anh.</p>
+<div><details id="tn"><summary>Sổ thuật ngữ: ${TN.length} từ kế toán, thuế</summary><div><input type="search" id="tim" placeholder="Tìm tiếng Anh hoặc tiếng Việt" aria-label="Tìm thuật ngữ"><div id="kq" class="tv">${thuatNgu('')}</div></div></details>
+<details><summary>Danh sách bài</summary><div>${BAI.map((b,i)=>khoaCua(i+1)!==khoa?'':`<a href="#bai-${i+1}">${i+1}. ${esc(b.vi)} <span class="soft small" lang="en">${esc(b.en)}</span></a>`).join('')}</div></details>
+<details><summary>Chuyển tiến độ sang máy khác</summary><div><p class="soft">Tiến độ chỉ nằm trong trình duyệt này. Trước khi đổi máy, chép mã dưới đây rồi dán vào máy mới.</p><textarea id="code" aria-label="Mã tiến độ">${esc(JSON.stringify(P))}</textarea><div class="row"><button data-a="copy">Chép mã</button><button class="alt" data-a="restore">Dùng mã trong ô</button></div><p id="cm" role="status"></p></div></details>
+<details><summary>Nguồn giọng đọc</summary><div class="small soft"><p>Giọng đọc do máy tạo, nên ngữ điệu có thể khác người thật đôi chỗ.</p><p>Tiếng Anh: Kokoro-82M (Apache 2.0).</p><p>Tiếng Việt: VieNeu-TTS, giọng Ngọc Huyền (Apache 2.0).</p></div></details></div></div></section>`}
+function speakView(){if(X.end)return `<div class="ex" style="text-align:center;justify-items:center">${X.q.length?`<span class="seal" lang="en" style="font-size:34px;padding:10px 14px;border-width:4px">PAID</span><h2>Xong phần này</h2><p class="soft">${X.k==='kho'?`Còn ${P.kho.length} câu cần luyện thêm.`:!P.nghe.includes(X.n)?'Nghe hết bài ở phần Nghe nữa là được dấu.':xong(X.n)?'Bài này đã có dấu.':'Làm thêm phần Đóng vai để được dấu.'}</p>`:'<h2>Chưa có câu nào cần ôn</h2>'}<div class="row" style="justify-content:center">${X.q.length&&(X.k!=='kho'||P.kho.length)?'<button class="alt" data-a="redo">Làm lại</button>':''}${X.k==='kho'?'<a class="b" href="#home">Về trang đầu</a>':`<a class="b" href="#bai-${after(X.n)}">Sang bài ${after(X.n)}</a>`}</div></div>`;
+ const[n,i]=X.q[X.i],[ja,vi]=sent(n,i),b=BAI[n-1],you=X.k!=='vai'||b.l[i][0]==='B',kh=P.kho.includes(n+'-'+i),hide=!X.open;
+ return `<p class="soft">Câu ${X.i+1} trên ${X.q.length}. ${X.k==='vai'?(you?'<b>Bạn nói</b>':esc(b.who)+' nói'):X.k==='noi'?'Nghe rồi nói theo':'Nói câu này bằng tiếng Anh'}</p><div class="ex">${hide?`<p class="big1">${esc(vi)}</p>`:`<p class="ja big1" lang="en">${esc(ja)}</p>${opt.vi||X.k!=='noi'?`<p class="soft">${esc(vi)}</p>`:''}`}</div>
+ ${you?'<div class="bar"><i id="gap"></i></div>':''}<p id="xm" role="status" style="min-height:24px">${you&&hide?'Nói to trước, rồi mở câu mẫu.':''}</p>
+ <div class="row">${hide?'<button data-a="open">Mở câu mẫu</button>':'<button class="alt" data-a="hear">Nghe câu mẫu</button><button data-a="step">Câu tiếp</button>'}${you&&!hide?`<button class="alt" data-a="kho" aria-pressed="${kh}">${kh?'Đã ghi để ôn':'Cần luyện thêm'}</button>`:''}</div>
+ ${you&&SR?`<div class="gr"><div class="row"><button class="alt" id="mic" data-a="mic" aria-pressed="false">${ic.mic}Bấm để nói</button></div><p id="mr" role="status">${X.kq||'<span class="soft small">Máy nghe câu bạn nói rồi so với câu mẫu. Trình duyệt gửi giọng nói đi để nhận chữ, app không lưu lại.</span>'}</p></div>`:''}
+ ${you&&!SR?`<p class="gr small">${self===top?'Trình duyệt này không có nút nói. Bạn mở link bằng Chrome hoặc Safari, hoặc dùng micro bàn phím ở dưới.':'Nút nói trên trang này cần Chrome trên máy tính. Trên điện thoại, bạn dùng micro bàn phím ở mục dưới.'}</p>`:''}
+ ${you?`<details ${X.box?'open':''} id="chk"><summary>${SR?'Nút nói không chạy? Dùng micro bàn phím':'Kiểm tra bằng micro bàn phím'}</summary><div><p class="soft small">Đổi bàn phím điện thoại sang tiếng Anh, chạm vào ô, bấm micro trên bàn phím rồi nói. Phần này so chữ máy nghe được, không chấm phát âm.</p><textarea id="say" lang="en" aria-label="Câu bạn nói">${esc(X.txt||'')}</textarea><div class="row"><button class="alt" data-a="check">So với câu mẫu</button></div><p id="res" role="status"></p></div></details>`:''}`}
+function lesson(){const b=BAI[cur-1],T=[['nghe','Nghe'],['noi','Nói theo'],['vai','Đóng vai'],['dich','Dịch nói']];
+ const head=`<div class="row bt"><a href="#home" style="min-height:44px;display:flex;align-items:center">Trang đầu</a><span class="soft">${KHOA[khoaCua(cur)].t}, tuần ${Math.ceil(cur/5)-MOC[khoaCua(cur)]/5}, ${b.lv}</span></div><div><p class="soft">Bài ${cur}. <span lang="en">${esc(b.en)}</span></p><h1 style="font-size:clamp(26px,5vw,36px)">${esc(b.vi)}</h1></div>`;
+ const tabs=`<nav aria-label="Phần của bài">${T.map(([k,t])=>`<button data-a="tab" data-k="${k}" ${k===tab?'aria-current="true"':''}>${t}${P[k].includes(cur)?' ✓':''}</button>`).join('')}</nav>`;
+ const gr=`<div class="gr"><p><b lang="en">${esc(b.g)}</b></p><p>${esc(b.gm)}</p></div>`,tv=`<div class="gr"><p><b>Từ cần nhớ</b></p><div class="tv">${b.tv.map(([e,v])=>`<p><b lang="en">${esc(e)}</b><br>${esc(v)}</p>`).join('')}</div></div>${b.n?`<div class="gr"><p><b>Ghi chú</b></p><p>${esc(b.n)}</p></div>`:''}`;
+ if(tab!=='nghe')return `<section class="band field"><div class="st">${head}</div></section><section class="band"><div class="st">${tabs}${tab==='dich'?gr:''}${speakView()}</div></section>`;
+ const li=(ja,vi,i,me)=>`<li><button data-a="line" data-i="${i}" class="${me?'me':''}"><span class="ja" lang="en">${esc(ja)}</span>${opt.vi?`<span class="soft">${esc(vi)}</span>`:''}</button></li>`;
+ return `<section class="band field"><div class="st">${head}<div><input type="range" id="seek" min="0" max="${b.d}" step="1" value="0" aria-label="Vị trí trong bài"><div class="time"><span id="t0">0:00</span><span>${mm(b.d)}</span></div></div>
+ <div class="keys"><button class="alt" data-a="prev" aria-label="Bài trước">${ic.prev}</button><button class="alt" data-a="b10" aria-label="Lùi 10 giây">−10</button><button class="big" id="pp" data-a="pp" aria-label="Phát">${ic.play}</button><button class="alt" data-a="f10" aria-label="Tới 10 giây">+10</button><button class="alt" data-a="nx" aria-label="Bài sau">${ic.next}</button></div><p id="msg" role="status" style="text-align:center"></p>
+ <div class="row bt">${seg('mode',[['next','Tự sang bài'],['one','Lặp bài'],['stop','Dừng sau bài']])}${seg('rate',[[.8,'0,8×'],[1,'1×'],[1.2,'1,2×']])}</div></div></section>
+ <section class="band"><div class="st">${tabs}${gr}${tv}<div class="row">${ck('vi','Hiện nghĩa tiếng Việt')}</div><h2>Hội thoại với ${esc(b.who[0].toLowerCase()+b.who.slice(1))}</h2><p class="soft small">Câu nền xanh là phần của bạn. Chạm vào câu để nghe từ câu đó.</p><ol class="lines">${b.l.map((x,i)=>li(x[1],x[2],i,x[0]==='B')).join('')}</ol><h2>Câu luyện thêm</h2><ol class="lines">${b.p.map((x,i)=>li(x[0],x[1],i+8)).join('')}</ol></div></section>`}
+function render(){app.innerHTML=view==='home'?home():view==='on'?`<section class="band field"><div class="st"><a href="#home">Trang đầu</a><h1>Ôn câu khó</h1></div></section><section class="band"><div class="st">${speakView()}</div></section>`:lesson();lineNow=-2;paint()}
+let shown=0;
+function route(){clearInterval(wt);stopClip();const h=location.hash.slice(1),m=/^bai-(\d+)$/.exec(h);if(m&&+m[1]>=1&&+m[1]<=N){const n=+m[1];if(n!==cur){au.pause();cur=n;P.cur=n;save()}view='bai';tab='nghe';X=null}else if(h==='on-lai'){view='on';start('kho',cur)}else{view='home';if(shown!==cur){khoa=khoaCua(cur);shown=cur}}render();scrollTo(0,0);if(view==='on')enter(false)}
+addEventListener('hashchange',route);
+const A={khoa(b){khoa=+b.dataset.v;render();$(`[data-a=khoa][data-v="${khoa}"]`).focus()},tab(b){const k=b.dataset.k;clearInterval(wt);stopClip();tab=k;if(k==='nghe'){X=null;render()}else{au.pause();start(k,cur);enter(true)}},
+ pp(){loaded===cur&&!au.paused?au.pause():playNow()},nx(){load(after(cur),true)},prev(){loaded===cur&&au.currentTime>5?au.currentTime=0:load(cur>1?cur-1:N,true)},b10(){if(loaded===cur)au.currentTime=Math.max(0,au.currentTime-10)},f10(){if(loaded===cur)au.currentTime=Math.min(BAI[cur-1].d-1,au.currentTime+10)},
+ line(b){const x=BAI[cur-1].s.find(y=>y[1]===+b.dataset.i);if(loaded!==cur)load(cur,false);const f=()=>{au.currentTime=x[0]};au.readyState?f():au.addEventListener('loadedmetadata',f,{once:true});playNow()},
+ opt(b){const k=b.dataset.k;opt[k]=k==='rate'?+b.dataset.v:b.dataset.v;saveO();au.defaultPlaybackRate=au.playbackRate=opt.rate;b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))},
+ open(){clearInterval(wt);X.txt=$('#say')?.value||'';X.open=true;render();const[n,i]=X.q[X.i];clip(n,i)},hear(){clearInterval(wt);const[n,i]=X.q[X.i];clip(n,i,X.k==='noi'?()=>wait(n,i):null)},step,redo(){start(X.k,X.n);enter(true)},
+ kho(b){const[n,i]=X.q[X.i],id=n+'-'+i,on=!P.kho.includes(id);P.kho=on?[...P.kho,id]:P.kho.filter(x=>x!==id);save();b.setAttribute('aria-pressed',on);b.textContent=on?'Đã ghi để ôn':'Cần luyện thêm'},
+ check(){const t=tu($('#say').value).length,r=$('#res');if(!t){r.textContent='Bạn nói hoặc gõ một câu trước nhé.';return}const[n,i]=X.q[X.i];r.innerHTML=cham($('#say').value,sent(n,i)[0])},mic:noi,
+ copy(){const e=$('#code'),m=$('#cm');e.value=JSON.stringify(P);navigator.clipboard.writeText(e.value).then(()=>m.textContent='Đã chép. Dán vào ô này trên máy mới.',()=>{e.select();m.textContent='Chưa chép được. Bạn giữ vào ô và chọn sao chép.'})},
+ restore(){const m=$('#cm');try{const o=JSON.parse($('#code').value),ok=n=>Number.isInteger(n)&&n>=1&&n<=N,q={cur:ok(o.cur)?o.cur:1,last:[0,1,2].map(i=>{const x=o.last?.[i];return ok(x)&&khoaCua(x)===i?x:MOC[i]+1})};for(const k of['nghe','noi','vai','dich'])q[k]=[...new Set((o[k]||[]).filter(ok))];q.kho=[...new Set((o.kho||[]).filter(s=>{const z=/^(\d+)-(\d+)$/.exec(s);return z&&ok(+z[1])&&+z[2]<12}))];P=q;cur=P.cur;khoa=khoaCua(cur);save();render();scrollTo(0,0)}catch{m.textContent='Mã chưa đúng. Bạn dán lại toàn bộ mã từ máy cũ.'}}};
+app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b)});
+app.addEventListener('input',e=>{if(e.target.id==='tim')$('#kq').innerHTML=thuatNgu(e.target.value);if(e.target.id==='seek'&&loaded===cur)au.currentTime=+e.target.value;if(e.target.id==='say'&&X)X.txt=e.target.value});
+app.addEventListener('toggle',e=>{if(e.target.id==='chk'&&X)X.box=e.target.open},true);
+app.addEventListener('change',e=>{const k=e.target.dataset.o;if(k){opt[k]=e.target.checked;saveO();render()}});
+/* bản mới của trang: giữ chỗ đang luyện */
+const hot=self.claude?.hot;hot?.snapshot(()=>({X,tab,view}));
+const boot=d=>{route();if(d?.X&&d.view===view&&(view==='on'||view==='bai')){X=d.X;tab=d.tab;render()}};
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>
